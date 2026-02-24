@@ -1,2 +1,0 @@
-# carrinho.sql
-carrinho uai
